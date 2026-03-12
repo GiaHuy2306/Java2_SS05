@@ -10,7 +10,6 @@ public class Dessert extends MenuItem {
 
     @Override
     public double calculatedPrice() {
-
         return getBasePrice();
     }
 
